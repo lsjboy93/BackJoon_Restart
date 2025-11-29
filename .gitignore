@@ -1,0 +1,18 @@
+# 빌드 결과물
+*.exe
+*.o
+*.out
+main
+main.exe
+
+# IDE 설정 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
